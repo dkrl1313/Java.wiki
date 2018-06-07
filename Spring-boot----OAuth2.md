@@ -1,8 +1,12 @@
 # Spring-boot에 구글 OAuth2 연동하기
 
 ### 1. OAuth 2.0 클라이언드 ID 생성
+> 구글
 1. https://console.developers.google.com/cloud-resource-manager 이동
-2. [OAuth 클라이언트 ID 생성 참고](https://m.blog.naver.com/PostView.nhn?blogId=p952973&logNo=221028003470&categoryNo=18&proxyReferer=&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+2. [구글 클라이언트 ID 생성 참고](https://m.blog.naver.com/PostView.nhn?blogId=p952973&logNo=221028003470&categoryNo=18&proxyReferer=&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F)
+> 페이스북
+1. https://developers.facebook.com/ 이동
+2. [페이스북 클라이언트 ID 생성 참고](https://dreamyoungs.github.io/tip/facebook-login-connect)
 
 ### 2. [ pom.xml ] dependency 추가
 ```
@@ -21,9 +25,15 @@
 </dependency>
 ```
 ### 3. [application.properties] 파일에 클라이언트 ID, 비밀번호 입력
+> 구글
 ```
 spring.security.oauth2.client.registration.google.client-id=
 spring.security.oauth2.client.registration.google.client-secret=
+```
+> 페이스북
+```
+spring.security.oauth2.client.registration.facebook.client-id=
+spring.security.oauth2.client.registration.facebook.client-secret=
 ```
 ### 4. [WebSecurityConfiguration.java]
 ```
