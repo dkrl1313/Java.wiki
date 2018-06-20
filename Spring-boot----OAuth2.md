@@ -59,3 +59,4 @@ public class WebSecurityConfiguration extends WebSecurityConfigurerAdapter {
     }
 }
 ```
+[참고 : Overriding Spring Boot 2.0 Auto-configuration](https://docs.spring.io/spring-security/site/docs/current/reference/html/jc.html)
